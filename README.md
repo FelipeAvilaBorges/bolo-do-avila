@@ -45,3 +45,4 @@ bolo-do-avila/
 ├── app.js          # Lógica do catálogo, carrinho, carrossel, validações e temas
 ├── fotos/          # (Opcional) Fotos locais dos bolos (ex: choc.jpg, ninho.jpg)
 └── giro/           # (Opcional) Sequência de quadros para giro 360° real (ex: giro/choc/1.jpg...)
+ 
